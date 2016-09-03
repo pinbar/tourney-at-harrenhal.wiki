@@ -1,7 +1,7 @@
 ## Welcome to the tourney-at-harrenhal wiki!
 
 ### Goal
-Build an app to manage a tournament bracket. The app will have an angular2 front end, a nodejs/express backend and cassandra database.
+Build an app to manage a tournament bracket. The app will have an Angular2/TypeScript front end, a NodeJS/Express backend and Cassandra database.
 
 _stretch goal: progressive web app using nativescript_
 
@@ -32,8 +32,8 @@ The initial commit code is unrelated but demonstrates JWT, tests and CI/CD hooks
 * leverage hosted continuous integration
 * continuous performance testing in local and CI
 * run in a clustered and load balanced setup
-* hosted on AWS
-* will be monitored in local
+* host on AWS
+* monitor in local and prod
 * SLAs: response time < 2 seconds; error rate < 0.01%
 
 ### Process
