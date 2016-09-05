@@ -1,7 +1,7 @@
 ## TODO
 
-1. Application logging using Winston for the nodejs/express layer (via a LoggingService facade)
-2. Cassandra integration
+1. ~~NodeJS async logging using Winston~~ [done]
+2. ~~Cassandra integration~~ [done]
 3. Perf testing integration (artillery?)
 4. nodejs cache integration
 5. AWS deployment setup
